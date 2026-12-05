@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Blutick Solutions Private Limited is a global financial markets solutions company delivering research-driven insights, analytical expertise, and technology-enabled solutions." />
+  <meta name="theme-color" content="#0A1228" />
+  <title>Blutick Solutions Private Limited | Global Financial Markets Research &amp; Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand" aria-label="Blutick Solutions Private Limited Home">
+        <span class="brand-top">
+          <span class="brand-wordmark">BLUTICK</span>
+          <svg class="brand-tick" viewBox="0 0 28 24" width="24" height="20" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="tickGold" x1="0" y1="24" x2="28" y2="0" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#C9A24B" />
+                <stop offset="100%" stop-color="#E6C675" />
+              </linearGradient>
+            </defs>
+            <path d="M3 13.5L9.5 19.5L25 4" stroke="url(#tickGold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M18.5 4H25V10.5" stroke="url(#tickGold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-sub">Solutions Private Limited</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">Who We Are</a></li>
+          <li><a href="#focus" class="nav-link">Business Focus</a></li>
+          <li><a href="#expertise" class="nav-link">Expertise</a></li>
+          <li><a href="#vision-mission" class="nav-link">Vision &amp; Mission</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <canvas class="hero-canvas" id="market-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            Global Financial Markets Solutions
+          </p>
+          <h1 class="hero-title" id="hero-title">
+            Research-driven insight across <span class="gold-text">global financial markets</span>
+          </h1>
+          <p class="hero-subtitle">
+            Combining market knowledge, quantitative research, and analytical technology to illuminate market structure, emerging trends, and risk dynamics.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#expertise" class="btn btn-primary">
+              Our Expertise
+              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L10.5 5M15.5 10L10.5 15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Us</a>
+          </div>
+
+          <ul class="trust-chips" aria-label="Core Market Domains">
+            <li class="chip">
+              <span class="chip-dot" aria-hidden="true"></span>
+              Equities
+            </li>
+            <li class="chip">
+              <span class="chip-dot" aria-hidden="true"></span>
+              Options
+            </li>
+            <li class="chip">
+              <span class="chip-dot" aria-hidden="true"></span>
+              Commodities
+            </li>
+            <li class="chip">
+              <span class="chip-dot" aria-hidden="true"></span>
+              Quant
+            </li>
+            <li class="chip">
+              <span class="chip-dot" aria-hidden="true"></span>
+              Technology
+            </li>
+            <li class="chip">
+              <span class="chip-dot" aria-hidden="true"></span>
+              Risk
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hero-bottom-rule" aria-hidden="true"></div>
+    </section>
+
+    <!-- About / Who We Are -->
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="section-tag">Who We Are</p>
+            <h2 class="section-title" id="about-title">
+              Institutional rigor for <span class="gold-text">informed decisions</span>
+            </h2>
+            <div class="gold-rule" aria-hidden="true"></div>
+            <p class="lead-paragraph">
+              Blutick Solutions Private Limited is a Global Financial Markets Solutions Company focused on delivering research-driven insights, analytical expertise and technology-enabled solutions across international financial markets.
+            </p>
+            <p class="body-paragraph">
+              We bring together market knowledge, quantitative research and practical industry experience to help clients better understand financial markets, identify emerging trends and make informed decisions. Our approach is built on analytical discipline, continuous learning, innovation and a commitment to delivering meaningful value to our clients.
+            </p>
+          </div>
+
+          <div class="about-visual reveal" aria-hidden="true">
+            <div class="glass-card architecture-card">
+              <div class="card-header-bar">
+                <span class="mono-label">ANALYTICAL ARCHITECTURE</span>
+                <span class="gold-badge">MULTI-ASSET RESEARCH</span>
+              </div>
+              <svg class="architecture-svg" viewBox="0 0 420 280" fill="none">
+                <defs>
+                  <linearGradient id="archGold" x1="0" y1="0" x2="420" y2="280" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#C9A24B" />
+                    <stop offset="100%" stop-color="#E6C675" />
+                  </linearGradient>
+                  <linearGradient id="archFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#C9A24B" stop-opacity="0.22" />
+                    <stop offset="100%" stop-color="#C9A24B" stop-opacity="0.0" />
+                  </linearGradient>
+                </defs>
+                <!-- Subtle grid -->
+                <g stroke="rgba(230,198,117,0.12)" stroke-width="1">
+                  <line x1="24" y1="44" x2="396" y2="44" />
+                  <line x1="24" y1="96" x2="396" y2="96" />
+                  <line x1="24" y1="148" x2="396" y2="148" />
+                  <line x1="24" y1="200" x2="396" y2="200" />
+                  <line x1="24" y1="248" x2="396" y2="248" />
+                  <line x1="84" y1="28" x2="84" y2="252" />
+                  <line x1="168" y1="28" x2="168" y2="252" />
+                  <line x1="252" y1="28" x2="252" y2="252" />
+                  <line x1="336" y1="28" x2="336" y2="252" />
+                </g>
+                <!-- Area wave -->
+                <path d="M24 210 C70 198, 96 154, 140 162 C184 170, 206 112, 252 118 C298 124, 336 68, 396 58 L396 248 L24 248 Z" fill="url(#archFill)" />
+                <!-- Secondary curve -->
+                <path d="M24 224 C86 210, 128 190, 174 178 C220 166, 268 150, 318 126 C350 110, 376 96, 396 88" stroke="rgba(255,255,255,0.28)" stroke-width="1.5" stroke-dasharray="4 4" />
+                <!-- Primary analytical curve -->
+                <path d="M24 210 C70 198, 96 154, 140 162 C184 170, 206 112, 252 118 C298 124, 336 68, 396 58" stroke="url(#archGold)" stroke-width="2.4" stroke-linecap="round" />
+                <!-- Structural nodes -->
+                <circle cx="140" cy="162" r="4.5" fill="#0A1228" stroke="#E6C675" stroke-width="2" />
+                <circle cx="252" cy="118" r="4.5" fill="#0A1228" stroke="#E6C675" stroke-width="2" />
+                <circle cx="396" cy="58" r="5.5" fill="#E6C675" />
+                <circle cx="396" cy="58" r="11" stroke="#E6C675" stroke-opacity="0.35" stroke-width="1.5" />
+                <!-- Pillars at bottom -->
+                <rect x="34" y="218" width="12" height="30" rx="2" fill="rgba(201,162,75,0.24)" />
+                <rect x="54" y="206" width="12" height="42" rx="2" fill="rgba(201,162,75,0.32)" />
+                <rect x="74" y="212" width="12" height="36" rx="2" fill="rgba(201,162,75,0.22)" />
+                <rect x="118" y="194" width="12" height="54" rx="2" fill="rgba(201,162,75,0.34)" />
+                <rect x="138" y="182" width="12" height="66" rx="2" fill="rgba(201,162,75,0.42)" />
+                <rect x="230" y="164" width="12" height="84" rx="2" fill="rgba(201,162,75,0.36)" />
+                <rect x="250" y="148" width="12" height="100" rx="2" fill="rgba(230,198,117,0.48)" />
+                <rect x="342" y="128" width="12" height="120" rx="2" fill="rgba(201,162,75,0.35)" />
+                <rect x="362" y="106" width="12" height="142" rx="2" fill="rgba(230,198,117,0.52)" />
+              </svg>
+              <div class="card-footer-bar">
+                <span>MARKET STRUCTURE</span>
+                <span>QUANTITATIVE MODELS</span>
+                <span>RISK FRAMEWORKS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach Strip -->
+    <section class="approach-strip" aria-label="Our Approach">
+      <div class="container">
+        <div class="approach-grid">
+          <div class="approach-item reveal">
+            <span class="approach-index">01</span>
+            <div class="approach-text">
+              <h3 class="approach-title">Analytical Discipline</h3>
+              <p class="approach-desc">Structured inquiry grounded in verifiable market data and rigorous methodology.</p>
+            </div>
+          </div>
+          <div class="approach-item reveal">
+            <span class="approach-index">02</span>
+            <div class="approach-text">
+              <h3 class="approach-title">Continuous Learning</h3>
+              <p class="approach-desc">Ongoing refinement of models and perspective as global market regimes evolve.</p>
+            </div>
+          </div>
+          <div class="approach-item reveal">
+            <span class="approach-index">03</span>
+            <div class="approach-text">
+              <h3 class="approach-title">Innovation</h3>
+              <p class="approach-desc">Modern analytical tooling and quantitative engineering built for clarity and speed.</p>
+            </div>
+          </div>
+          <div class="approach-item reveal">
+            <span class="approach-index">04</span>
+            <div class="approach-text">
+              <h3 class="approach-title">Client Value</h3>
+              <p class="approach-desc">Practical, research-backed perspective aligned with client decision workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Business Focus -->
+    <section class="section focus-section" id="focus" aria-labelledby="focus-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Our Business Focus</p>
+          <h2 class="section-title" id="focus-title">
+            Six pillars of <span class="gold-text">market intelligence</span>
+          </h2>
+          <p class="section-subtitle">
+            Focused analytical capabilities across multi-asset research, quantitative modeling, trading technology, and risk assessment.
+          </p>
+        </div>
+
+        <div class="focus-grid">
+          <!-- Card 1 -->
+          <article class="glass-card focus-card reveal">
+            <div class="focus-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <path d="M5 24V16M11 24V12M17 24V14M23 24V8M27 24H4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M5 13L11 9L17 11.5L23 5.5L27 7" stroke="#E6C675" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title">Global Equities Analysis</h3>
+            <p class="card-text">
+              Cross-regional equity research examining market structure, sector rotation, liquidity patterns, and fundamental drivers across international exchanges.
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="glass-card focus-card reveal">
+            <div class="focus-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <path d="M4 23C9 23 11 10 16 10C21 10 23 23 28 23" stroke="#E6C675" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M4 23H28" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                <line x1="16" y1="6" x2="16" y2="25" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2.5 2.5" />
+                <circle cx="16" cy="10" r="2.2" fill="#E6C675" />
+              </svg>
+            </div>
+            <h3 class="card-title">Global Options Analysis</h3>
+            <p class="card-text">
+              Analytical coverage of volatility surfaces, term structures, skew dynamics, and derivatives positioning across global options venues.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="glass-card focus-card reveal">
+            <div class="focus-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <polygon points="16,4 27,10.5 27,21.5 16,28 5,21.5 5,10.5" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                <path d="M16 4V16M16 16L27 10.5M16 16L5 10.5M16 16V28" stroke="#E6C675" stroke-width="1.6" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title">Commodity Market Research</h3>
+            <p class="card-text">
+              Structured research on energy, metals, and agricultural complexes, evaluating supply-demand balances, forward curves, and macro linkages.
+            </p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="glass-card focus-card reveal">
+            <div class="focus-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <rect x="5" y="5" width="22" height="22" rx="3" stroke="currentColor" stroke-width="1.6" />
+                <circle cx="11" cy="20" r="1.8" fill="#E6C675" />
+                <circle cx="15.5" cy="15.5" r="1.8" fill="#E6C675" />
+                <circle cx="19" cy="17" r="1.8" fill="#E6C675" />
+                <circle cx="22.5" cy="10.5" r="1.8" fill="#E6C675" />
+                <path d="M9 22L23 10" stroke="#E6C675" stroke-width="1.5" stroke-dasharray="2.5 2.5" />
+              </svg>
+            </div>
+            <h3 class="card-title">Quantitative &amp; Statistical Research</h3>
+            <p class="card-text">
+              Empirical time-series modeling, factor analysis, and statistical validation designed to uncover repeatable structural relationships in market data.
+            </p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="glass-card focus-card reveal">
+            <div class="focus-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <rect x="4" y="6" width="24" height="16" rx="2.5" stroke="currentColor" stroke-width="1.7" />
+                <path d="M10 26H22M16 22V26" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                <path d="M9 16L13 12L17 14.5L23 10" stroke="#E6C675" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title">Trading Technology &amp; Analytics</h3>
+            <p class="card-text">
+              Purpose-built data pipelines, analytical dashboards, and research infrastructure that translate complex market feeds into clear operational insight.
+            </p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="glass-card focus-card reveal">
+            <div class="focus-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <path d="M16 4L26 8.5V15.5C26 21.8 21.7 26.7 16 28.5C10.3 26.7 6 21.8 6 15.5V8.5L16 4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                <path d="M11.5 16L14.5 19L20.5 13" stroke="#E6C675" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title">Risk &amp; Market Analytics</h3>
+            <p class="card-text">
+              Scenario analysis, exposure decomposition, and correlation diagnostics supporting disciplined risk visibility across changing volatility regimes.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Areas of Expertise -->
+    <section class="section expertise-section" id="expertise" aria-labelledby="expertise-title">
+      <div class="container">
+        <div class="expertise-layout">
+          <div class="expertise-intro reveal">
+            <p class="section-tag">Our Areas of Expertise</p>
+            <h2 class="section-title" id="expertise-title">
+              Depth across <span class="gold-text">asset classes</span> &amp; analytical systems
+            </h2>
+            <div class="gold-rule" aria-hidden="true"></div>
+            <p class="body-paragraph">
+              Every domain integrates market microstructure awareness with quantitative rigor and scalable analytical engineering.
+            </p>
+
+            <div class="expertise-visual glass-card" aria-hidden="true">
+              <div class="matrix-header">
+                <span class="mono-label">RESEARCH MATRIX</span>
+                <span class="mono-label gold-text">5 CORE DOMAINS</span>
+              </div>
+              <svg class="matrix-svg" viewBox="0 0 340 160" fill="none">
+                <line x1="20" y1="32" x2="320" y2="32" stroke="rgba(255,255,255,0.08)" />
+                <line x1="20" y1="64" x2="320" y2="64" stroke="rgba(255,255,255,0.08)" />
+                <line x1="20" y1="96" x2="320" y2="96" stroke="rgba(255,255,255,0.08)" />
+                <line x1="20" y1="128" x2="320" y2="128" stroke="rgba(255,255,255,0.08)" />
+                <rect x="28" y="25" width="175" height="14" rx="2" fill="rgba(201,162,75,0.28)" stroke="#C9A24B" stroke-width="1" />
+                <rect x="64" y="57" width="210" height="14" rx="2" fill="rgba(230,198,117,0.22)" stroke="#E6C675" stroke-width="1" />
+                <rect x="42" y="89" width="240" height="14" rx="2" fill="rgba(201,162,75,0.26)" stroke="#C9A24B" stroke-width="1" />
+                <rect x="92" y="121" width="195" height="14" rx="2" fill="rgba(230,198,117,0.2)" stroke="#E6C675" stroke-width="1" />
+              </svg>
+            </div>
+          </div>
+
+          <ol class="expertise-list">
+            <li class="expertise-item glass-card reveal">
+              <span class="expertise-num">01</span>
+              <div class="expertise-body">
+                <h3 class="expertise-item-title">Global Equities and Options Markets</h3>
+                <p class="expertise-item-desc">
+                  Analysis of cash equity liquidity, index constituents, implied volatility regimes, and multi-expiry options market behavior.
+                </p>
+              </div>
+            </li>
+            <li class="expertise-item glass-card reveal">
+              <span class="expertise-num">02</span>
+              <div class="expertise-body">
+                <h3 class="expertise-item-title">Commodity Markets and Derivatives</h3>
+                <p class="expertise-item-desc">
+                  Examination of global commodity benchmarks, calendar spreads, seasonality, and derivatives term structures across major hubs.
+                </p>
+              </div>
+            </li>
+            <li class="expertise-item glass-card reveal">
+              <span class="expertise-num">03</span>
+              <div class="expertise-body">
+                <h3 class="expertise-item-title">Quantitative and Fundamental Research</h3>
+                <p class="expertise-item-desc">
+                  Synthesis of macroeconomic fundamentals, balance-sheet context, and statistical modeling to evaluate structural market trends.
+                </p>
+              </div>
+            </li>
+            <li class="expertise-item glass-card reveal">
+              <span class="expertise-num">04</span>
+              <div class="expertise-body">
+                <h3 class="expertise-item-title">Market Analytics and Risk Assessment</h3>
+                <p class="expertise-item-desc">
+                  Diagnostic measurement of cross-asset correlations, drawdown regimes, tail sensitivity, and liquidity conditions.
+                </p>
+              </div>
+            </li>
+            <li class="expertise-item glass-card reveal">
+              <span class="expertise-num">05</span>
+              <div class="expertise-body">
+                <h3 class="expertise-item-title">Trading Technology and Analytical Solutions</h3>
+                <p class="expertise-item-desc">
+                  Engineering of automated market data ingestion, structured research toolkits, and interactive analytical workflows.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision and Mission Side by Side -->
+    <section class="section vm-section" id="vision-mission" aria-labelledby="vm-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Purpose &amp; Direction</p>
+          <h2 class="section-title" id="vm-title">
+            Our <span class="gold-text">Vision</span> &amp; <span class="gold-text">Mission</span>
+          </h2>
+        </div>
+
+        <div class="vm-grid">
+          <article class="glass-card vm-card reveal" aria-labelledby="vision-heading">
+            <div class="vm-card-top">
+              <span class="vm-label">OUR VISION</span>
+              <svg class="vm-icon" viewBox="0 0 28 28" width="24" height="24" fill="none" aria-hidden="true">
+                <path d="M2.5 14C5.5 8.5 9.5 6 14 6C18.5 6 22.5 8.5 25.5 14C22.5 19.5 18.5 22 14 22C9.5 22 5.5 19.5 2.5 14Z" stroke="#E6C675" stroke-width="1.6" />
+                <circle cx="14" cy="14" r="3.2" stroke="#E6C675" stroke-width="1.6" />
+              </svg>
+            </div>
+            <h3 class="vm-heading" id="vision-heading">Global Recognition in Research &amp; Innovation</h3>
+            <p class="vm-copy">
+              To become a globally recognised financial markets solutions provider, distinguished by research excellence, technological innovation, analytical expertise and trusted client relationships.
+            </p>
+          </article>
+
+          <article class="glass-card vm-card reveal" aria-labelledby="mission-heading">
+            <div class="vm-card-top">
+              <span class="vm-label">OUR MISSION</span>
+              <svg class="vm-icon" viewBox="0 0 28 28" width="24" height="24" fill="none" aria-hidden="true">
+                <circle cx="14" cy="14" r="10" stroke="#E6C675" stroke-width="1.6" />
+                <circle cx="14" cy="14" r="5" stroke="#E6C675" stroke-width="1.6" />
+                <circle cx="14" cy="14" r="1.5" fill="#E6C675" />
+              </svg>
+            </div>
+            <h3 class="vm-heading" id="mission-heading">Empowering Informed Market Perspective</h3>
+            <p class="vm-copy">
+              To empower clients with reliable financial market research, actionable insights and technology-driven analytical solutions, delivered through professional expertise, integrity and a commitment to continuous improvement.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Get in Touch</p>
+          <h2 class="section-title" id="contact-title">
+            Connect with <span class="gold-text">Blutick Solutions</span>
+          </h2>
+          <p class="section-subtitle">
+            Reach out for institutional inquiries regarding our market research capabilities and analytical technology solutions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Form -->
+          <div class="glass-card contact-form-card reveal">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contact-name">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    autocomplete="name"
+                    placeholder="Your full name"
+                    required
+                  />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="you@organization.com"
+                    required
+                  />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-phone">Phone Number <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="contact-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="+91 90000 00000"
+                  required
+                />
+                <span class="field-error" id="error-phone" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">Message <span class="required-mark" aria-hidden="true">*</span></label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Share how we can assist with your market research or analytical requirements"
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Submit Inquiry
+                <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                  <path d="M4.5 10H15.5M15.5 10L10.5 5M15.5 10L10.5 15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </form>
+
+            <div class="form-success" id="form-success" hidden role="status" aria-live="polite">
+              <div class="success-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 28 28" width="28" height="28" fill="none">
+                  <circle cx="14" cy="14" r="12" stroke="#E6C675" stroke-width="1.8" />
+                  <path d="M8.5 14.5L12.2 18.2L19.8 10.5" stroke="#E6C675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="success-title">Thank you for reaching out</h3>
+              <p class="success-text" id="success-summary">
+                Your inquiry has been recorded in this preview session. For direct contact, please call us at +91 9000050444.
+              </p>
+              <button type="button" class="btn btn-secondary btn-sm" id="reset-form-btn">Send Another Message</button>
+            </div>
+          </div>
+
+          <!-- Company Details -->
+          <aside class="glass-card company-details-card reveal" aria-label="Company Contact Information">
+            <p class="mono-label gold-text">CORPORATE OFFICE</p>
+            <h3 class="details-company">Blutick Solutions Private Limited</h3>
+            <div class="gold-rule" aria-hidden="true"></div>
+
+            <dl class="details-list">
+              <div class="detail-item">
+                <dt>
+                  <svg class="detail-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                    <path d="M10 2.5C6.96 2.5 4.5 4.96 4.5 8C4.5 12.12 10 17.5 10 17.5C10 17.5 15.5 12.12 15.5 8C15.5 4.96 13.04 2.5 10 2.5Z" stroke="#E6C675" stroke-width="1.5" />
+                    <circle cx="10" cy="8" r="2" stroke="#E6C675" stroke-width="1.5" />
+                  </svg>
+                  Registered Address
+                </dt>
+                <dd>
+                  Flat 131, Vasavi Indraprastha Apartments,<br />
+                  Czech Colony, Street No 131,<br />
+                  Hyderabad, Telangana 500018, IN
+                </dd>
+              </div>
+
+              <div class="detail-item">
+                <dt>
+                  <svg class="detail-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                    <path d="M4.2 3.5H7.2L8.6 7L6.8 8.2C7.7 10.1 9.2 11.6 11.1 12.5L12.3 10.7L15.8 12.1V15.1C15.8 16 15.1 16.7 14.2 16.7C8.6 16.4 3.6 11.4 3.3 5.8C3.3 4.9 4 4.2 4.2 3.5Z" stroke="#E6C675" stroke-width="1.5" stroke-linejoin="round" />
+                  </svg>
+                  Telephone
+                </dt>
+                <dd>
+                  <a href="tel:+919000050444" class="detail-link">+91 9000050444</a>
+                </dd>
+              </div>
+
+              <div class="detail-item">
+                <dt>
+                  <svg class="detail-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                    <rect x="3" y="4.5" width="14" height="11" rx="1.8" stroke="#E6C675" stroke-width="1.5" />
+                    <path d="M6.5 8.5H13.5M6.5 11.5H11" stroke="#E6C675" stroke-width="1.5" stroke-linecap="round" />
+                  </svg>
+                  GST Number
+                </dt>
+                <dd class="mono-value">36AAHCB2273N1ZD</dd>
+              </div>
+            </dl>
+
+            <div class="details-note">
+              <p>
+                Inquiries submitted via the form are handled directly through our institutional desk. Please ensure your telephone number or email is accurate so we may respond.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="brand" aria-label="Back to top">
+            <span class="brand-top">
+              <span class="brand-wordmark">BLUTICK</span>
+              <svg class="brand-tick" viewBox="0 0 28 24" width="22" height="18" fill="none" aria-hidden="true">
+                <path d="M3 13.5L9.5 19.5L25 4" stroke="#E6C675" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M18.5 4H25V10.5" stroke="#E6C675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="brand-sub">Solutions Private Limited</span>
+          </a>
+          <p class="footer-tagline">
+            Research-driven insights, analytical expertise, and technology-enabled solutions across global financial markets.
+          </p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h4 class="footer-heading">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="#about">Who We Are</a></li>
+              <li><a href="#focus">Our Business Focus</a></li>
+              <li><a href="#expertise">Areas of Expertise</a></li>
+              <li><a href="#vision-mission">Vision &amp; Mission</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-heading">Legal &amp; Registration</h4>
+            <ul class="footer-legal-list">
+              <li><strong>Blutick Solutions Private Limited</strong></li>
+              <li>GST Number: <span class="mono-inline">36AAHCB2273N1ZD</span></li>
+              <li>Phone: <a href="tel:+919000050444">+91 9000050444</a></li>
+              <li>Flat 131, Vasavi Indraprastha Apartments, Czech Colony, Street No 131, Hyderabad, Telangana 500018, IN</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="current-year">2026</span> Blutick Solutions Private Limited. All rights reserved.
+        </p>
+        <p class="disclaimer">
+          Content is for information and research purposes only and is not investment advice.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
